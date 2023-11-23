@@ -61,4 +61,20 @@ top to bottom direction
 skinparam backgroundColor BACKGROUND_COLOR
 
 actor US                           #green;line:green;line.bold;text:purple
+rectangle "SISTEMA FLEX " as Sistema   #white;line:black;line.bold;text:black; {
+    usecase "Abrir sistema" as At             #lightgreen;line:blue;line.bold;text:blue
+    usecase "Digitar us. e senha" as Card        #lightgreen;line:blue;line.bold;text:blue
+    usecase "Digitar a ação" as Sol           #lightgreen;line:blue;line.bold;text:blue
+    usecase "Ação 300" as Pag                      #lightgreen;line:blue;line.bold;text:blue
+    usecase "Tirar rel." as Ag            #lightgreen;line:blue;line.bold;text:blue
+    usecase "Enviar Rel." as Env  #lightgreen;line:blue;line.bold;text:blue
+   
+US --  At                              #blue;line:blue;line.bold;text:blue
 
+At ..> Card                               #blue;line:blue;text:blue
+Card ..> Sol                       #blue;line:blue;text:blue
+Sol ..> Pag                      #blue;line:blue;text:blue
+Pag ..> Ag                      #blue;line:blue;text:blue
+Ag ..> Env                      #blue;line:blue;text:blue
+
+@enduml
