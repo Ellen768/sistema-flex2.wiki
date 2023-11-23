@@ -78,3 +78,23 @@ Pag ..> Ag                      #blue;line:blue;text:blue
 Ag ..> Env                      #blue;line:blue;text:blue
 
 @enduml
+2.2.2 Fluxos dos casos de uso (Casos de Uso Expandidos e Diagramas de
+Atividades
+Descreve como o usuario entra, se caso não tiver um usuario criado ou uma ação liberada o master faz isso,  e mosta também como gera um relatório.
+
+![image](https://github.com/Ellen768/sistema-flex2/assets/148002304/72d2efe6-646e-4a8c-a3a9-3c21d326df9a)
+skinparam backgroundcolor transparent
+|usuario|
+start
+:entra no sistema;
+|master|
+:cria um usuario;
+:libera a ação;
+
+|#lightgreen|Sistema|
+:Digita us e a senha]
+:pesquisa a ação;
+:entra na ação e gera um relatório;
+
+|usuario|
+:manda o relatório por e-mail;
