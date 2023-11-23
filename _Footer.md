@@ -98,3 +98,20 @@ start
 
 |usuario|
 :manda o relatório por e-mail;
+2.2.2.1 Caso de Uso expandido "Gerar relatórios":
+Caso de Uso: Gerar relatório.
+Atores: usuario e master.
+Propósito: liberar ação e gerar relatório.
+Descrição: a pessoa entra no software do sistema flex e digita o seu usuario e ao entrar pesquisa a ação e gera um relatório.
+
+|                   Ação do Usuario                                      |            Resposta do Sistema         |
+|------------------------------------------------------------------------|----------------------------------------|
+| 1- O usuario entra no sistema e didgita uma senha;                     | - Usuario não existe;                  |
+| 2- O usuario master cria um usuario;                                   | - Cria uma senha nova;                 |
+| 3- O usuario digita uma ação;                                          | - Ação não encontrada;                 |
+| 4- Digita a ação de novo;                                              | - Abre a ação;                         |
+| 5- "Gerar relatório;                                                   | - Gera;                                |
+| 6- O usuario decide se quer no excel;                                  | - Abre o relatório ne excel;           |
+| 7- Manda no e-mail;                                                    |                                        |
+|------------------------------------------------------------------------|----------------------------------------|
+
