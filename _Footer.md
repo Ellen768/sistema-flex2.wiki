@@ -119,47 +119,70 @@ Descrição: a pessoa entra no software do sistema flex e digita o seu usuario e
 
 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes, Associações, nomes das associações, Multiplicidades e Atributos) @startuml
 
+@startuml
 !theme carbon-gray
+!define BACKGROUND_COLOR white
+skinparam backgroundColor BACKGROUND_COLOR
 
 ' Definindo as classes
 
 class master {
-
-nome: String
-criar usuario: String
-liberar ações: String } class Usuario {
-nome: String
-senha: String
-ações: String } class Sistema {
-usuario: String
-senha: String }
-class Ações {
-
-nome: String
-numero : String
+  - nome: String
+  - criarUsuario(): String
+  - liberarAcoes(): String
 }
 
-class Relatório {
-
-Editar: String
+class Usuario {
+  - nome: String
+  - senha: String
+  - acoes: String
 }
 
-class enviar {
+class Sistema {
+  - usuario: String
+  - senha: String
+}
 
-salvar: String
-} class e-mail {
+class Acoes {
+  - nome: String
+  - numero: String
+}
 
-nome: String
-e-mail: String } class excel {
-nome: String
-} class imprimir {
+class Relatorio {
+  - editar(): String
+}
 
-nome da impressora : String } class salvar {
-nome: String }
+class Enviar {
+  - salvar(): String
+}
+
+class Email {
+  - nome: String
+  - enderecoEmail: String
+}
+
+class Excel {
+  - nome: String
+}
+
+class Imprimir {
+  - nomeDaImpressora: String
+}
+
+class Salvar {
+  - nome: String
+}
+
 ' Relações de associação com multiplicidades e direções
 
-master “1” -- "1.2" Usuario: Cria e libera a ação > Usuario "1.2" -- "1..3" Sistema : entra > Sistema "1.3" -- "1..4" Ações : Pesquisa >
+master "1" --> "0..*" Usuario : controla
+Usuario "1" --> "1" Sistema : acessa
+Usuario "1" --> "0..*" Acoes : possui
+Acoes "1" --> "0..1" Relatorio : edita
+Enviar "1" --> "1" Email : envia
+Enviar "1" --> "1" Excel : envia
+Imprimir "1" --> "1" Salvar : imprime
+@enduml
+![image](https://github.com/Ellen768/sistema-flex2/assets/148002304/cc6fb0f0-9d5f-40cf-9564-fdf2ddd4b301)
 
-' Relações de generalização/especialização Ações <|-- Relatório Relatório "" <|-- "" enviar : envia > enviar "" <|-- "" e-mail : manda > enviar "" <|-- "" excel : exportar > enviar "" <|-- "" imprimir : imprime > enviar "" <|-- "" salvar : salva >
 
-@endum
