@@ -185,4 +185,21 @@ Imprimir "1" --> "1" Salvar : imprime
 @enduml
 ![image](https://github.com/Ellen768/sistema-flex2/assets/148002304/cc6fb0f0-9d5f-40cf-9564-fdf2ddd4b301)
 
+![image](https://github.com/Ellen768/sistema-flex2/assets/148002304/207a322b-d613-42d4-ac92-b22e96581595)
+
+![image](https://github.com/Ellen768/sistema-flex2/assets/148002304/76dd6041-42b4-428e-be01-8d1e8fec98ee)
+
+![image](https://github.com/Ellen768/sistema-flex2/assets/148002304/1cd8c829-b22b-452d-a9f5-8c5419a7c13a)
+
+![image](https://github.com/Ellen768/sistema-flex2/assets/148002304/3355f808-ae9a-4d67-9ca4-2e163b881198)
+
+![image](https://github.com/Ellen768/sistema-flex2/assets/148002304/cd74d136-b424-4695-8274-86f95d409a2c)
+
+![image](https://github.com/Ellen768/sistema-flex2/assets/148002304/8c31642b-4c54-4ade-8db0-987e5c167946)
+
+![image](https://github.com/Ellen768/sistema-flex2/assets/148002304/667bb3e1-c6d9-4e12-8064-b18164ebb33f)
+
+![image](https://github.com/Ellen768/sistema-flex2/assets/148002304/7202eee5-f85e-4e1f-ae77-9c8531ea2678)
+
+![image](https://github.com/Ellen768/sistema-flex2/assets/148002304/80e5eb56-e958-4c92-9fec-d8b243e957c3)
 
